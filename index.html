@@ -374,7 +374,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .kitiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .kitile{display:grid;grid-template-rows:auto auto;gap:12px;align-content:start;text-align:left;font:inherit;color:inherit;padding:12px 12px 16px;border-radius:18px;background:color-mix(in srgb,currentColor 5%,transparent);border:1.5px solid color-mix(in srgb,currentColor 16%,transparent);cursor:pointer;transition:transform .3s,box-shadow .3s,border-color .3s}
 .kitile:hover,.kitile:focus-visible{transform:translateY(-4px) rotate(-.6deg);border-color:var(--terra);box-shadow:0 18px 30px -22px rgba(42,32,27,.7)}
-.kitile:first-child{grid-column:1/-1}
+.kitile:first-child,.kitile:last-child:nth-child(even){grid-column:1/-1}
 .kt-prev{position:relative;display:flex;align-items:center;justify-content:center;gap:6px;height:92px;border-radius:12px;overflow:hidden;background:#F7F1E6}
 .kt-book{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-rows:none;align-items:center}
 .kt-book .kt-prev{height:84px;justify-content:flex-start;padding:0 14px;gap:0}
@@ -594,7 +594,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <p class="kicker">KI-Projekt · fiktive Marke</p>
         <h2 class="bw"><span>blick</span><i>/</i><span>wechsel</span></h2>
         <span class="stamp">Diese Marke gibt es nicht</span>
-        <p>blick/wechsel ist eine ausgedachte Tierschutz-Initiative mit dem Claim „Jedes Tier verdient eine Stimme“. In nur einer Woche habe ich sie im Rahmen meiner KI-Fortbildung an der Startplatz AI Academy entwickelt: vom Brandbook über Logo-Animation und Jingle bis zum Reel.</p>
+        <p>blick/wechsel ist eine ausgedachte Tierschutz-Initiative mit dem Claim „Jedes Tier verdient eine Stimme“. In nur einer Woche habe ich sie im Rahmen meiner KI-Fortbildung an der Startplatz AI Academy entwickelt: vom Brandbook über Logo-Animation bis zum Reel.</p>
         <button class="btn" id="flipbtn" type="button" aria-pressed="false">Blick wechseln</button>
       </div>
       <div class="kitiles rv" id="kitiles">
@@ -605,10 +605,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <button class="kitile" type="button" data-ki="logo">
           <span class="kt-prev kt-logo" aria-hidden="true"><img src="media/ki/logo.png" alt=""></span>
           <span class="kt-txt"><b>Logo-Animation</b><span>Das Logo in Bewegung</span></span>
-        </button>
-        <button class="kitile" type="button" data-ki="jingle">
-          <span class="kt-prev kt-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-          <span class="kt-txt"><b>Jingle</b><span>Der Sound der Marke</span></span>
         </button>
         <button class="kitile" type="button" data-ki="reel">
           <span class="kt-prev kt-pic" aria-hidden="true"><img src="media/ki/reel-poster.jpg" alt=""></span>
